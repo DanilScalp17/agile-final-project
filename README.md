@@ -1,6 +1,6 @@
 # agile-final-project
 
-Final project for the Agile & Scrum course: an Agile plan for a **product catalog backend** of an e-commerce site, managed on a Kanban board (GitHub Projects → "Final Project").
+Final project for the Agile & Scrum course: an Agile plan for a product catalog backend of an e-commerce site, managed on a Kanban board in GitHub Projects ("Final Project").
 
 ## Stakeholder requirements
 
@@ -17,6 +17,6 @@ Final project for the Agile & Scrum course: an Agile plan for a **product catalo
 
 ## Board columns
 
-`Icebox` → `Product Backlog` → `Sprint Backlog` → `In Progress` → `Review/QA` → `Done`
+Icebox, Product Backlog, Sprint Backlog, In Progress, Review/QA, Done
 
-User stories are written with the [User Story issue template](.github/ISSUE_TEMPLATE/user-story.md): *As a … I need … So that …* with acceptance criteria in Gherkin (*Given … When … Then …*).
+User stories are written with the [User Story issue template](.github/ISSUE_TEMPLATE/user-story.md): "As a ... I need ... So that ..." with acceptance criteria in Gherkin syntax (Given ... When ... Then ...).
